@@ -337,6 +337,42 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-rashed-almajed/5acf573bde2dd6
 
 
 
+#EXTINF:-1 tvg-name="Sharjah TV" tvg-id="SharjahTV.ae" tvg-chno="1" tvg-country="AE" group-title="Sharjah",Sharjah TV
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Al Wousta" tvg-id="SharjahSports.ae" tvg-chno="3" tvg-country="AE" group-title="Sharjah",Al Wousta
+https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Ajman TV" tvg-id="AjmanTV.ae" tvg-chno="16" tvg-country="AE" group-title="Ajman",Ajman TV
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Ajman TV" tvg-id="AjmanTV.ae" tvg-chno="1" tvg-country="AE" group-title="Ajman",Ajman TV
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="MBC 1" tvg-id="MBC1.ae" tvg-chno="3" tvg-country="AE" group-title="MBC & Al Arabiya",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+
+#EXTINF:-1 tvg-name="MBC 3" tvg-id="MBC3.ae" tvg-chno="5" tvg-country="AE" group-title="MBC & Al Arabiya",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-name="MBC 4" tvg-id="MBC4.ae" tvg-chno="6" tvg-country="AE" group-title="MBC & Al Arabiya",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-id="MBC5.ae" tvg-chno="7" tvg-country="AE" group-title="MBC & Al Arabiya",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+
+#EXTINF:-1 tvg-name="MBC Bollywood" tvg-id="MBCBollywood.ae" tvg-chno="9" tvg-country="AE" group-title="MBC & Al Arabiya",MBC Bollywood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-name="MBC Drama" tvg-id="MBCDrama.ae" tvg-chno="10" tvg-country="AE" group-title="MBC & Al Arabiya",MBC Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+
+#EXTINF:-1 tvg-name="MBC Persia" tvg-id="MBCPersia.ae" tvg-chno="12" tvg-country="AE" group-title="MBC & Al Arabiya",MBC Persia
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+
+
+
+
+
+
+
 
 
 
