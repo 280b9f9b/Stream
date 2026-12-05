@@ -377,7 +377,353 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc4976
 
 
 
+#EXTINF:-1 tvg-country="AL" group-title="Music",AlbKanale Music TV (1080p)
+https://secured.albportal.net:2083/AlbKanaleMusicTv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AZ" group-title="Music",KANAL 65 Music
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AZ" group-title="Music",KN Music TV (1080p)
+https://cdn4.yayin.com.tr/kntv/video.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AZ" group-title="Music",MUSIC AZERBAIJAN (720p)
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AZ" group-title="Music",NOW Music az
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AZ" group-title="Music",Ulduz Music az
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="BG" group-title="Music",Hit Mix Music
+http://213.91.179.28:8000/play/a0cl?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CL;CO;PE" group-title="Music",Frecuencia Musical TV [Not 24/7]
+https://s2.tvdatta.com:3307/hybrid/play.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CL" group-title="Music",Retromusica Television (720p)
+https://vdochile.com:3864/stream/play.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CN" group-title="Music",CCTV-Storm Music (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub&checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",Claro Musica TV (1080p)
+http://45.171.64.30:6060/play/a010?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",Claro Musica TV (1080p)
+http://45.171.64.30:6060/play/a010/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",MasMusica FM (720p)
+https://video.ejeserver.com/live/masmusica.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",MasMusica FM (720p)
+https://movil.ejeserver.com/live/masmusica.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",Supermúsica TV (720p)
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CO" group-title="Music",Tropical Music TV (720p)
+https://server80.servistreaming.com:3074/hybrid/play.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CR" group-title="Music",Vintage Music (720p)
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CZ" group-title="Music",Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CZ" group-title="Music",Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CZ" group-title="Music",Music Box Hits
+http://88.212.15.50/live/mb_hits/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="CZ" group-title="Music",RetroMusicTV (360p)
+https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="EE" group-title="Music",Vantage Music (720p) [Geo-blocked]
+https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="EE" group-title="Music",Vantage Music (720p) [Geo-blocked]
+https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="EE" group-title="Music",Vantage Music (720p) [Geo-blocked]
+https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="EE" group-title="Music",Vantage Music UK (1080p) [Geo-blocked]
+https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="FR" group-title="Music",4Music
+https://4muhls.persiana.live/hls/stream.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="FR" group-title="Music",M6 Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="DE" group-title="Music",Adria Music Television
+https://adriaapp.b-cdn.net/1080p/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="DE" group-title="Music",Folx Music Television
+https://folxapp.b-cdn.net/1080p/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="DE" group-title="Music",One Music Television
+https://oneapp.b-cdn.net/1080p/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="DE" group-title="Music",Zwei Music Television
+https://zweiapp.b-cdn.net/1080p/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="GT" group-title="Music",Peniel Musical (480p)
+https://s.emisoras.tv:8081/penielmusical/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="HU" group-title="Music",Oxygen Music (1080p)
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",7S Music (576p)
+https://cdn.pishow.tv/ott/live/1257/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",7S Music (576p)
+https://fta.ektv.in/live/771/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",7S Music (576p)
+https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",B4U Music (576p)
+https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",B4U Music (576p)
+https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",B4U Music (576p)
+https://cdn.pishow.tv/ott/live/415/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",B4U Music (576p)
+https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",B4U Music (576p)
+https://fta.ektv.in/live/157/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Dhoom Music (576p)
+https://fta.ektv.in/live/378/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Dhoom Music (576p)
+https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Dhoom Music (720p)
+https://cdn.pishow.tv/ott/live/1456/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",ETV Music (1080p)
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Epic Music (576p)
+https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Epic Music (576p)
+https://fta.ektv.in/live/469/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Epic Music (576p)
+https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Epic Music Digital (1080p)
+https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Mh 1 Music (720p)
+https://livestream.jswk.online/playlisttest/live/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Music India (576p)
+https://fta.ektv.in/live/158/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Music India (576p)
+https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Music India (576p)
+https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Music India (576p) [Geo-blocked]
+https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Music India (720p) [Not 24/7]
+https://cdn.pishow.tv/ott/live/226/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",PTC Music (576p)
+https://cdn.pishow.tv/ott/live/1501/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",PTC Music (576p)
+https://fta.ektv.in/live/181/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",PTC Music (576p)
+https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Public Music (576p)
+https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Public Music (576p)
+https://fta.ektv.in/live/240/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Public Music (720p) [Not 24/7]
+https://cdn.pishow.tv/ott/live/441/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Punjabi Music HD (720p)
+https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Steelbird Music (720p) [Not 24/7]
+https://cdn2.in/SteelbirdMusicTVhls/live.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tarang Music (720p)
+https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",YRF Music (1080p)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",YRF Music Nepal
+https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="Music",ZB Music (720p)
+https://server.zillarbarta.com/zbmusic/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="ID" group-title="Music",Music Information Channel (720p)
+https://mic.siar.us/mic/live/mic.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IR" group-title="Music",4Music
+https://itthls.wns.live/hls/stream.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IR" group-title="Music",Persiana Music
+https://musichls.persiana.live/hls/stream.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IL" group-title="Music",Music IL,Music IL (720p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IT" group-title="Music",Euro Indie Music Chart TV
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="MT" group-title="Music",Smash Music [Geo-blocked]
+http://80.79.6.221:25461/smash/public/10?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="NG" group-title="Music",AMusic Channel
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PK" group-title="Music",JooMusic (720p)
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",Disco Polo Music (1080p)
+http://92.114.85.87:8014/play/a007/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",Disco Polo Music (1080p)
+http://185.227.34.179:8080/disco-polo-music/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",Music Box Polska (1080p) [Geo-blocked]
+https://vs2131.vcdn.biz/7c9ec24eb8edee7c3d3b96d9f3135f48_megogo/live/hls/b/700_2490_4000/u_sid/0/o/156751011/rsid/75909724-61e8-406f-9c58-f0491247f2a6/u_uid/0/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/91.226.196.37*asn/u_srvc/81255/u_did/web_duMuKipCoyWU9tWH3VWiK9eX5ZPorcR6/type.live/chunklist-sid750262562196381400-b4000000.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",Music Box Polska [Geo-blocked]
+https://vs2133.vcdn.biz/0f0f85e2ea3607b5c396ef68d55c3168_megogo/live/hls/b/4000/u_sid/0/o/156751011/rsid/062147ff-ed0c-4d9c-a131-2bf42026e640/u_uid/0/u_vod/1/u_device/embed_all/u_devicekey/_embed_web/lip/57.128.235.172*asn/type.live/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",Polsat Music (1080p)
+http://92.114.85.87:8001/play/a00z/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PL" group-title="Music",VOX Music TV (1080p)
+http://92.114.85.87:8016/play/a00a/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PT" group-title="Music",HALLO MUSIC
+https://cdn-5.nxplay.com.br/HALLOMUSIC/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PT" group-title="Music",Kuriakos Music
+https://w2.manasat.com/kmusic/kmusic.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RO" group-title="Music",Balcan Music TV (1080i)
+https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8&checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RO" group-title="Music",H!t Music Channel (Romania) (576i)
+http://91.235.165.117:8001/play/a01e/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RO" group-title="Music",Music Channel SD (576i)
+http://91.235.165.117:8001/play/a01u/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RO" group-title="Music",Tequila Music TV
+https://stream.tequilamusic.net/hls/tequila_tv.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RU" group-title="Music",First Music (Opt-1)
+http://rtmp.one.by:2300/?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="RU" group-title="Music",First Music (Opt-2)
+http://rtmp.one.by:1300/?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="SA" group-title="Music",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="ES" group-title="Music",Sol Música (720p)
+https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="TR" group-title="Music",AFN MUSIC IRAN
+https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="TR" group-title="Music",SPIRIT TV MUSIC
+https://cdnlive.myspirit.tv/LS-ATL-43240-2/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",1HD (Music) (US) (Spanish)
+http://spb1.peers.tv/streaming/firstmuz/16/hd/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",30A Music
+https://30a-tv.com/music.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",30A Music
+http://30a-tv.com/music.m3u8?iptvm3uplaylists.m3u8&checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",FON Music (1080p)
+https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",First Music Channel Bielorrusia
+http://hz1.teleport.cc/HLS/SD.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",KN Music TV
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="Music",Music : Kronehit TV HD
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8?checkedby:iptvcat.net
 
 
 
+
+
+#EXTINF:-1 tvg-country="AU" group-title="movies",Action Hollywood Movies (1080p)
+https://amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AU" group-title="movies",MovieSphere (1080p)
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AU" group-title="movies",SBS World Movies [Geo-blocked]
+https://i.mjh.nz/.r/sbs-4syd.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AU" group-title="movies",Zee Bollymovies Australia (1080p) [Geo-blocked]
+https://amg17931-zee-amg17931c8-samsung-au-8871.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="DE" group-title="movies",Adult Swim Home Movies (1080p) [Geo-blocked]
+https://adultswim-vodlive.cdn.turner.com/live/test-2/stream_de.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",All Time Movies (576p)
+https://fta.ektv.in/live/54/54_0.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",All Time Movies (576p)
+https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Asianet Movies (396p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",B4U Movies (1080p) [Geo-blocked]
+https://amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",B4U Movies (576p)
+https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",B4U Movies (576p)
+https://fta.ektv.in/live/43/43_0.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",B4U Movies (576p)
+https://cdn.pishow.tv/ott/live/419/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",B4U Movies (576p)
+https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Goldmines Movies (576p)
+https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Goldmines Movies (576p)
+https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Goldmines Movies (576p)
+http://103.175.73.12:8080/live/51/51_0.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Goldmines Movies (576p)
+https://cdn.pishow.tv/ott/live/1461/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Goldmines Movies (576p)
+https://fta.ektv.in/live/51/51_0.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",MH One Movies (576p)
+https://fta.ektv.in/live/639/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",MH One Movies (576p)
+https://samitaorigin.tangotv.in/MHONEMOVIE/SAMITAORIGIN/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Manoranjan Movies (576p)
+https://fta.ektv.in/live/47/47_0.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Manoranjan Movies (576p)
+https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Movies Now HD (576p)
+http://27.124.71.27/Movies_Now/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Oscar Movies Bhojpuri (576p)
+https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Oscar Movies Bhojpuri (576p)
+https://fta.ektv.in/live/348/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Oscar Movies Bhojpuri (720p)
+https://cdn.pishow.tv/ott/live/233/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Public Movies (576p)
+https://fta.ektv.in/live/239/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Public Movies (576p)
+https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Star Maa Movies HD (720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Star Movies ()
+https://p4kp.rjmbts.workers.dev/349.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Star Movies Select ()
+https://p4kp.rjmbts.workers.dev/353.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="IN" group-title="movies",Wayanad Vision Movies (720p)
+https://online.wayanadvision.in/hls/wvmovies.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="MM" group-title="movies",MWD Movies [Not 24/7]
+http://203.81.84.130/hls/mwd_movie/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PT" group-title="movies",AXN Movies (Portugal) (720p)
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="PT" group-title="movies",SONY MOVIES
+https://cdn-5.nxplay.com.br/SONY_MOVIES/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="SA" group-title="movies",Movies Action (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="SA" group-title="movies",Movies Thriller (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="SG" group-title="movies",Zee Bollymovies (1080p) [Geo-blocked]
+https://amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="ES" group-title="movies",Rakuten TV - Top Movies
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="ES" group-title="movies",Rakuten TV Family Movies
+https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="movies",Action Hollywood Movies
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="movies",Jalsha Movies (1080p)
+https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="movies",Moviesphere (England)
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="movies",My time Movies Network
+https://mytime-tcl.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="UN" group-title="movies",Toonami Aftermath Movies (540p)
+http://api.toonamiaftermath.com:3000/movies/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="GB" group-title="movies",Great! Movies (1080p)
+https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="GB" group-title="movies",wedo movies (1080p) [Geo-blocked]
+https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",30A TV Classic Movies
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Action Hollywood Movies (720p) [Geo-blocked]
+https://actionhollywood-klowdtv.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Adult Swim Home Movies (1080p) [Geo-blocked]
+https://adultswim-vodlive.cdn.turner.com/live/test-2/stream.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",At the Movies (1080p) [Geo-blocked]
+https://amg00136-amg00136c3-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00136-amg00136c3-amgplt0022/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",FMH Movies (1080p)
+http://45.186.254.75:8000/play/a07j/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Free Holiday Movies (1080p) [Geo-blocked]
+https://amg00346-vizioservicesll-oando2-vizious-ztssf.amagi.tv/playlist/amg00346-vizioservicesll-oando2-vizious/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Free Movies+ (1080p) [Geo-blocked]
+https://amg02042-amg02042c26-vizio-us-4381.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Gravitas Movies (1080p)
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Hallmark Movies & More (1080p) [Geo-blocked]
+https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Magnificent Movies Network
+https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",MovieSphere (1080p) [Geo-blocked]
+https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",MovieSphere (1080p) [Geo-blocked]
+https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Movies! KPVM-LD (480p)
+https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",OUTflix Movies (1080p) [Geo-blocked]
+https://amg00375-amg00375c29-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00375-amg00375c29-amgplt0022/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Shout! Movies (1080p) [Geo-blocked]
+https://amg00163-amg00163c15-vizio-us-7500.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",Sony Movies (United States) (720p)
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",TVS Classic Movies (288p)
+https://bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",TVS Classic Movies (288p)
+https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",TVS Nostalgia Movies (480p)
+https://bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",TVS Nostalgia Movies (480p)
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",WBTV At the Movies (720p) [Geo-blocked]
+https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",WBTV At the Movies [Geo-blocked]
+https://lnc-wbd-at-the-movies.tubi.video/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="US" group-title="movies",WBTV At the Movies [Geo-blocked]
+https://livetv-fa.tubi.video/wbd-at-the-movies/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="VN" group-title="movies",ON Movies (720p)
+https://freem3u.xyz/api/live/play.m3u8?vid=181&checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="" group-title="movies",YES Movies Action HD (Израиль)
+http://myott.top/stream/DT6QU63K5VX/380.m3u8?checkedby:iptvcat.net
 
