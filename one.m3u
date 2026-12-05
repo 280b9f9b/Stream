@@ -55,10 +55,7 @@ https://n0d.radiojar.com/shcthrfbsxquv
 
 
 
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/sba01_sharjah_tv.png" ,Sharjah TV
-https://svs.itworkscdn.net/smc1live/smc1.smil/playlist.m3u8
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/sba02_sharjah_sports_tv.png" ,Sharjah Sports TV
-https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/sba03_holy_quran.png" ,Holy Quran
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
 #EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/sba04_al_sharqiya.png" ,Al Sharqiya
@@ -74,14 +71,7 @@ https://svs.itworkscdn.net/smcquranlive/quranradiolive/chunks.m3u8
 #EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/sba09_watar.png" ,Watar
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/chunks.m3u8
 
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/fcma01_fujairah_tv.png" ,Fujairah TV
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/fujairahpublish/fujairah_source/chunks.m3u8
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/fcma02_fujairah_fm.png" ,Fujairah FM
-https://live.kwikmotion.com/fujairahradiolive/fujairahradio/chunks.m3u8
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/fcma03_vibe_fm.png" ,Vibe FM
-https://live.kwikmotion.com/fujairahviberadiolive/fujairahviberadio/chunks.m3u8
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/fcma04_zayed_radio.png" ,Zayed Radio
-https://live.kwikmotion.com/fujairahquranradiolive/fujairahquranradio/chunks.m3u8
+
 
 #EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/ais01_ajman_tv.png" ,Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
@@ -94,142 +84,66 @@ https://stream.radio.co/s6004eac2f/listen
 #EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/ais05_channel_4_104.8_fm.png" ,Channel 4 104.8 FM
 https://streams.radio.co/sce558c2e6/listen
 
-#EXTINF:-1 group-title="#Emarat" tvg-logo="https://tvch.netlify.app/ag01_al_dafrah_tv.png" ,Al Dafrah TV
-https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/23cf2e00-28b0-b7b4-2569-ab7d19233fd7/source/index.m3u8
-
-
-
-#EXTINF:-1 group-title="#ExtraPlus" tvg-id="Alarabiya.ae" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al%20Arabiya.png",News: Al Arabiya
-https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-id="AlHadath.sa" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al%20Hadath.png",News: Al Arabiya Al Hadath
-https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-id="(no tvg-id)" tvg-name="Al-Arabiya-Business" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al-Arabiya-Business.png" ,Business: AlArabiya Business
-https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,Business: AlArabiya English
-https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-id="(no tvg-id)" tvg-name="Al-Arabiya-Business" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al-Arabiya-Business.png" ,Programs: AlArabiya Programs
-https://d1j4r34gq3qw9y.cloudfront.net/out/v1/96804f3a14864641a21c25e8ca9afb74/index.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-id="(no tvg-id)" tvg-name="Alarabiya FM" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Alarabiya FM.png" ,Radio: Alarabiya FM
-https://fm.alarabiya.net/fm/myStream/playlist.m3u8
 
 
 
 
 
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al Jazeera Mubasher.png" ,News: Al Jazeera Mubasher
-https://streamer1.qna.org.qa/148133841_live/148133841_296.sdp/chunklist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al Jazeera Arabic.png" ,News: Al Jazeera
-https://streamer1.qna.org.qa/148133697_live/148133697_63.sdp/chunklist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al Jazeera English.png" ,News: Al Jazeera English
-https://live-hls-web-aje.getaj.net/alternative/AJE/01.m3u8
+
+
+
+
+
+
+
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al Jazeera Documentary.png" ,Documentary: Al Jazeera Documentary
 https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/AL24_News_Logo.svg" ,News: AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8
-
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Alaraby%20TV.png" ,News: Al Araby TV
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Alaraby%202%20TV.png" ,News: Al Araby TV 2
 https://live.kwikmotion.com/alaraby2live/alaraby2.smil/alaraby2publish/alaraby2_720p/chunks.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Al Araby TV FM
 https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
-
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al%20Ekhbariya.png" ,News: Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://play-lh.googleusercontent.com/L_977g62i9jvgXeiBzz0itqMsJT30SqwZzQzctpV_RhPSaJe97HmgM3IBZzRhPGbsg" ,News: Al Ghad TV
-https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKl_GmNvq75vOGbzYSu-PD9V3vajLM6ETbTg&s" ,News: Al Iraqia News
-https://cdn.catiacast.video/abr/78054972db7708422595bc96c6e024ac/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://jordandaily.net/wp-content/uploads/2024/04/mamalka-780x470.jpg" ,News: Al Mamlaka TV
-https://bcovlive-a.akamaihd.net/4109c7ba30fd4a44ad9afe917c67a8c8/eu-central-1/6415809151001/playlist_dvr.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/81/New_Al-Manar_logo.PNG" ,News: AL Manar
-https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Almasar_TV_Logo.png" ,News: Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQEgEIY5qsiLSg/company-logo_200_200/company-logo_200_200/0/1654581705049?e=2147483647&v=beta&t=7yO4ePbd3EFGk8qop8zI8Y5_I36ZPblLIOffxg5y7AA" ,News: Al Mashhad
-https://fastly.live.brightcove.com/6378439181112/ap-south-1/6313884884001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWR2d3RnLmVncmVzcy5qYXYzemwiLCJhY2NvdW50X2lkIjoiNjMxMzg4NDg4NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MzEzODg0ODg0MDAxIl0sImp0aSI6IjYzNzg0MzkxODExMTIifQ.EdlNOMQrd1QZ3Y_9mU1f4eKS3spc8eU5sIlXnWLbgmY/playlist-hls.m3u8
-
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%B4%D8%B9%D8%A7%D8%B1_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9.svg" ,News: Al Masirah
-https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://www.ibb-news.com/wp-content/uploads/2018/11/IMG_20181128_163245_180.jpg" ,News: Al Masirah Mubacher
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/33/Al_Mayadeen_logo.svg/1200px-Al_Mayadeen_logo.svg.png" ,News: Al Mayadeen
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://tvtvtv.ru/logos/alyaum_tv.png" ,News: Al Yaum TV
-https://iko-live.akamaized.net/AlyuamTV/master.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://raw.githubusercontent.com/280b9f9b/Stream/refs/heads/main/Extra/tvg-logo/Al-Sharqiya%20News.png" ,News: Al-Sharqiya News
-https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://factjo.com/App_Themes/webSite/imgThemes/mainlogo2023a.png" ,News: Alhaqeqa Aldawlia
-https://ghaasiflu.online/alhqeqa/index.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/AlHurra_logo.svg" ,News: Alhurra
-https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038900/MBN_Alhurra_Worldsafe_HLS/master.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqlulD9vMpvgTSVLSbNRPJc9uQon4ZxLDDEg&s" ,News: Almahriah TV
 https://starmenajo.com/hls/almahriah/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0SgN7YLGG_aZB9EW3bB4Xp-2zzGl-v4Efig&s" ,News: ALWifak News TV
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: BBC Arabic
-https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: CGTN Arabic
-https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Channel 8 Kurdish
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Dijlah TV
-https://ghaasiflu.online/Dijlah/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: DW Arabic
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: France 24 Arabic
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: I24 News Arabic
-https://bcovlive-a.akamaihd.net/95116e8d79524d87bf3ac20ba04241e3/eu-central-1/5377161796001/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: iNEWS TV
-https://live.i-news.tv/hls/stream.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Kolalnas TV
-https://htvint.mada.ps/kolalnas/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: KTV News
 https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Makan 33
-https://makan.media.kan.org.il/hls/live/2024680/2024680/master.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Medi 1 TV Arabic
-https://streaming1.medi1tv.com/live/smil:medi1ar.smil/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Medi 1 TV Maghreb
-https://streaming1.medi1tv.com/live/smil:medi1tv.smil/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Miracle Channel
 https://miracle.stream.boxigy.com/hls/miracle1.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Nabaa TV
-http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Nablus TV
-http://htvmada.mada.ps:8888/nabluslive/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Oman Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: On E
-https://bcovlive-a.akamaihd.net/3dc60bab470f4c9fbf00408ecb7c3d7a/eu-west-1/6057955906001/playlist_dvr.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Palestine Al Yawm
-https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: RT Arabic
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Shams TV
 https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Syria TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: TRT Arabi
-http://185.234.111.229:8000/play/a002
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Welat TV
 http://stream.welattv.net:1935/welat/tv/.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Afghanistan International
 https://hls.afintl.com/hls/stream.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: UTV
-https://mn-nl.mncdn.com/utviraqi2/64c80359/index.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Voice of Lebanon
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: Yemen Today TV
 https://video.yementdy.tv/hls/yementoday.m3u8
-#EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,News: NBN
-http://5.9.119.146:8883/nbn/index.m3u8
-
-
 #EXTINF:-1 group-title="#ExtraPlus" tvg-logo="" ,Movies: Ajyal TV
 http://htvmada.mada.ps:8888/ajyal/index.m3u8
 
